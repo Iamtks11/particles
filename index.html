@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Particle Morphing 3D Shapes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="container">
+        <canvas id="canvas"></canvas>
+        <div id="ui">
+            <div id="instructions">
+                <p>Mouse: Rotate | Use buttons below to change shape</p>
+                <p>Current Shape: <span id="current-shape">Sphere</span></p>
+            </div>
+        </div>
+        <div id="color-bar">
+            <button id="button-rainbow">Rainbow</button>
+            <button id="button-fire">Fire</button>
+            <button id="button-ocean">Ocean</button>
+            <button id="button-sunset">Sunset</button>
+            <button id="button-monochrome">Monochrome</button>
+        </div>
+        <div id="bottom-bar">
+            <button id="button-sphere">Sphere</button>
+            <button id="button-torus">Torus</button>
+            <button id="button-cube">Cube</button>
+            <button id="button-pyramid">Pyramid</button>
+            <button id="button-terrain">Terrain</button>
+        </div>
+    </div>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+
+    <!-- Main App -->
+    <script src="app.js"></script>
+</body>
+</html>
